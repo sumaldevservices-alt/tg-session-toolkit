@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg-session-toolkit"
+version = "1.0.0"
+authors = [
+  { name="Sumal Dev Services", email="sumaldevservices-alt@users.noreply.github.com" },
+]
+description = "Fast, secure Telegram MTProto StringSession decoder, validator & DC inspector (Telethon & Pyrogram)."
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Communications :: Chat",
+]
+dependencies = []
+
+[project.scripts]
+tg-session = "tg_session_toolkit.cli:main"

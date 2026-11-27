@@ -1,0 +1,2 @@
+# Zero external dependencies required for decoding & validation!
+# Standard library only (base64, struct, ipaddress)
